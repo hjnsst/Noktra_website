@@ -1,0 +1,124 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 15.7%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 15.7%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 15.7%;
+    --primary: 24 97% 49%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 174 100% 38%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 40 6% 93%;
+    --muted-foreground: 36 4% 49%;
+    --accent: 40 6% 93%;
+    --accent-foreground: 0 0% 15.7%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 36 6% 83%;
+    --input: 36 6% 83%;
+    --ring: 24 97% 49%;
+    --radius: 0.5rem;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+
+  body {
+    font-family: 'Noto Sans JP', sans-serif;
+    background-color: #F5F4F2;
+    color: #282828;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: rgba(249, 99, 2, 0.2);
+    color: #282828;
+  }
+}
+
+@layer components {
+  .container-main {
+    max-width: 1680px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: clamp(20px, 3.472vw, 48px);
+    padding-right: clamp(20px, 3.472vw, 48px);
+  }
+
+  .section-label-eyebrow {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #F96302;
+  }
+
+  .section-label-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: #282828;
+    margin-top: 8px;
+  }
+
+  .btn-ghost {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    border: 1px solid #282828;
+    border-radius: 999px;
+    padding: 14px 32px;
+    font-size: 14px;
+    font-weight: 400;
+    color: #282828;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    background: transparent;
+  }
+
+  .btn-ghost:hover {
+    background: #282828;
+    color: #FFFFFF;
+  }
+
+  .hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .hero-3d-text {
+    perspective: 1000px;
+  }
+
+  .hero-3d-text-inner {
+    transform: perspective(1000px) rotateX(15deg) rotateY(-5deg);
+    transform-style: preserve-3d;
+  }
+
+  .glass-card {
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 12px;
+  }
+
+  .diagonal-line {
+    position: absolute;
+    width: 100%;
+    height: 20px;
+    background: #F5F4F2;
+  }
+}
